@@ -2,7 +2,9 @@ import React, { useState, useEffect } from 'react';
 import axios from 'axios';
 import './App.css'; // อย่าลืมสร้างไฟล์ App.css แล้วเอา CSS ที่ให้ไว้ก่อนหน้าไปใส่นะครับ
 
-const API_URL = "http://localhost:5000/tasks";
+// const API_URL = "http://localhost:5000/tasks";
+
+const API_URL = "https://chatdanai-special-topic.onrender.com/tasks";
 
 function App() {
   const [tasks, setTasks] = useState([]);
